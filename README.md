@@ -27,5 +27,7 @@ This repository presents a **purely logical design** (plain-English algorithms, 
 * `01_Problem_Analysis_and_Scope.md` – Sierra Leone PHU context, system boundaries, inputs, outputs, and business rules.
 * `02_Variables_and_Plain_English_Algorithm.md` – Data dictionary and step-by-step plain-English logic.
 * `03_Structured_Pseudocode.md` – Modular pseudocode using sequence, selection, and iteration.
-* `04_Flowcharts/` – Visual logic diagrams (Mermaid / Draw.io exports).
-* `Final_Report/` – Formatted Word document (`Tahoma, Size 10, 1.15 spacing, Justified`).
+* `04_Flowcharts/` – Visual logic diagrams .
+* `Final_Report/` – Formatted Word document .
+
+
